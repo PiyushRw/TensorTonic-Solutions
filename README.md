@@ -10,6 +10,16 @@ TensorTonic is a platform where you can implement core algorithms of Machine Lea
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
 
+## Local checks
+
+The [dot product solution](dot-product/dot-product.py) accepts two equal-length numeric vectors. It returns a `float` (`0.0` for two empty vectors) and raises `ValueError` if the lengths differ.
+
+Run the regression tests from the repository root with Python 3; no third-party dependencies are needed:
+
+```sh
+python -B -m unittest discover -s tests -v
+```
+
 <!-- tensortonic:start -->
 # Piyush Rawat's TensorTonic Solutions
 
